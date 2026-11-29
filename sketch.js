@@ -30,7 +30,6 @@ function draw() {
   // Dibuja el video en modo espejo
   flippedVideo = ml5.flipImage(video);
   image(flippedVideo, 0, 0);
-  flippedVideo.remove();
 
   // Muestra la etiqueta detectada y el porcentaje de confianza
   fill(255);
@@ -42,9 +41,7 @@ function draw() {
 
 // Función para clasificar fotograma por fotograma
 function classifyVideo() {
-  flippedVideo = ml5.flipImage(video);
-  classifier.classify(flippedVideo, gotResult);
-  flippedVideo.remove();
+  classifier.classify(video, gotResult);
 }
 
 // Callback que recibe los resultados del modelo
