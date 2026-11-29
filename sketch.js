@@ -1,5 +1,5 @@
-// Pega aquí la URL de tu modelo subido a Teachable Machine (debe terminar en /)
-let imageModelURL = 'https://teachablemachine.withgoogle.com/models/TU_ID_AQUI/';
+// URL de tu modelo subido a Teachable Machine
+let imageModelURL = 'https://teachablemachine.withgoogle.com/models/yCmv9AggV/';
 
 let classifier;
 let video;
